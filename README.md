@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/moon-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/moon-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/moon-dark.svg">
-  <img src="assets/moon-light.svg" width="100%" alt="Decretum, Roblox developer. A dithered drawing of a white-suited Roblox character with clawed shoulders, smirking in front of a full moon.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/crow-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/crow-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crow-dark.svg">
+  <img src="assets/crow-light.svg" width="100%" alt="Decretum, Roblox developer. A dithered drawing of a white-suited Roblox character with clawed shoulders, smirking in front of a full moon as a crow flies past.">
 </picture>
 
 Hey, I'm Decretum.
