@@ -1,4 +1,8 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/still-dark-narrow.png">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still-light-narrow.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/still-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still-light.png">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/crow-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/crow-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/crow-dark.svg">
