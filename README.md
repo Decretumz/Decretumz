@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Decretum, Roblox developer. A dithered drawing of a white Roblox character in a torn, patterned cape, a rosary around one arm, smiling in front of a full moon.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/moon-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/moon-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/moon-dark.svg">
+  <img src="assets/moon-light.svg" width="100%" alt="Decretum, Roblox developer. A dithered drawing of a white-suited Roblox character with clawed shoulders, smirking in front of a full moon.">
 </picture>
 
 Hey, I'm Decretum.
