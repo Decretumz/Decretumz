@@ -31,4 +31,4 @@ I'll occasionally post some of my projects, experiments, and resources here.
 
 ### Find me
 
-[Roblox](https://www.roblox.com/users/2030391213/profile) · [Discord](https://discord.com/users/263680968777400320)
+[Portfolio](https://decretum.pages.dev) · [Roblox](https://www.roblox.com/users/2030391213/profile) · [Discord](https://discord.com/users/263680968777400320)
